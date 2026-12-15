@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 0 280 280" width="280" height="280">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F3D58A"/>
+      <stop offset="0.45" stop-color="#C9A45C"/>
+      <stop offset="1" stop-color="#8A6422"/>
+    </linearGradient>
+    <linearGradient id="goldH" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8A6422"/>
+      <stop offset="0.5" stop-color="#F3D58A"/>
+      <stop offset="1" stop-color="#8A6422"/>
+    </linearGradient>
+    <linearGradient id="dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1F2630"/>
+      <stop offset="1" stop-color="#07090C"/>
+    </linearGradient>
+    <path id="arcTop" d="M46,104 A76,76 0 0 1 194,104"/>
+  </defs>
+  <!-- outer shield -->
+  <path d="M120 8 L222 40 L222 132 C222 200 176 246 120 272 C64 246 18 200 18 132 L18 40 Z" fill="url(#gold)"/>
+  <path d="M120 20 L210 48 L210 132 C210 192 170 234 120 258 C70 234 30 192 30 132 L30 48 Z" fill="url(#dark)"/>
+  <path d="M120 28 L202 54 L202 132 C202 187 166 226 120 249 C74 226 38 187 38 132 L38 54 Z" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <!-- top arc name -->
+  <text font-family="Poppins, Arial Black, sans-serif" font-weight="800" font-size="21" letter-spacing="2.5" fill="url(#goldH)">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">VALCREST</textPath>
+  </text>
+  <!-- stars -->
+  <g fill="url(#gold)">
+    <path d="M60 112 l3 6 6.5 1 -4.7 4.5 1.1 6.5 -5.9-3.1 -5.9 3.1 1.1-6.5 -4.7-4.5 6.5-1z"/>
+    <path d="M180 112 l3 6 6.5 1 -4.7 4.5 1.1 6.5 -5.9-3.1 -5.9 3.1 1.1-6.5 -4.7-4.5 6.5-1z"/>
+  </g>
+  <!-- inner crest -->
+  <circle cx="120" cy="140" r="44" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="120" cy="140" r="38" fill="#0B0E12" stroke="url(#gold)" stroke-width="1"/>
+  <text x="120" y="153" text-anchor="middle" font-family="Poppins, Arial Black, sans-serif" font-weight="800" font-size="34" fill="url(#gold)" letter-spacing="1">VSS</text>
+  <!-- laurel -->
+  <g fill="none" stroke="url(#gold)" stroke-width="2" stroke-linecap="round"><path d="M74 140 C70 168 84 192 110 202"/><path d="M166 140 C170 168 156 192 130 202"/></g>
+  <g fill="url(#gold)">
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(72 150) rotate(-15)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(168 150) rotate(15)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(74 164) rotate(-30)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(166 164) rotate(30)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(80 177) rotate(-48)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(160 177) rotate(48)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(89 188) rotate(-62)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(151 188) rotate(62)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(100 196) rotate(-78)"/>
+    <path d="M0 0 C4 -5 4 -13 0 -18 C-4 -13 -4 -5 0 0Z" transform="translate(140 196) rotate(78)"/>
+  </g>
+  <!-- ribbon -->
+  <path d="M40 206 L200 206 L192 220 L200 234 L40 234 L48 220 Z" fill="url(#gold)"/>
+  <text x="120" y="225.5" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="12.5" letter-spacing="2" fill="#0B0E12">SECURITY SERVICES</text>
+</svg>
